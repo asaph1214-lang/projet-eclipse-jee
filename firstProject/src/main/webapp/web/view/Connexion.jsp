@@ -105,7 +105,7 @@
     </div>
 
     <div class="field">
-      <label for="password">Mot de passe</label>
+      <label for="password">Mots de passe</label>
       <input id="password" type="password" name="password" required />
     </div>
 
