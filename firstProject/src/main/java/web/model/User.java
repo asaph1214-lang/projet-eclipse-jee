@@ -31,18 +31,33 @@ public class User {
 	public void setPrenom(String prenom) {
 		_prenom = prenom;
 	}
+	public void setEmail(String email) {
+		_email = email;
+	}
+	
+	public void setMotPasse(String motPasse) {
+		_motPasse = motPasse;
+	}
+	
+	public void setRmotPasse(String rmotPasse) {
+		_rmotPasse = rmotPasse;
+	}
 	
 	// garde
-	public String getGarde() {
+	public String getGrade() {
 		return _garde;
 	}
-	public void setgarde(String garde) {
+	public void setGrade(String garde) {
 		_garde = garde;
 	}
 	
 	// email
 	public String getEmail() {
 		return _email;
+	}
+	
+	public String getMotPasse() {
+		return _motPasse;
 	}
 
 }
