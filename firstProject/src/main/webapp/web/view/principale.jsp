@@ -5,13 +5,13 @@
     <meta charset="UTF-8">
     <title>Principale — Établissement</title>
     <style type="text/css">
-	    	
+
 	body {
 	    background-color: #b5b5b5;
 	    padding: 12px;
 	    margin: 0;
 	}
-	
+
 	.fenetre-app {
 	    display: flex;
 	    height: 600px;
@@ -39,11 +39,11 @@
 	    border-bottom: 1px solid #7a7a7a;
 	    background: linear-gradient(to bottom, #a9c68b, #6b9a52);
 	}
-	
+
 	.elements-menu.actif{
 		background: linear-gradient(to bottom, #9ab6dc, #5f82b5);
 	}
-	
+
 	.zone-droite {
 	    flex: 1;
 	    padding: 18px 28px;
