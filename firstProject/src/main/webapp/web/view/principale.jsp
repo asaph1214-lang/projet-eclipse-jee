@@ -1,4 +1,8 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<%
+	String menuHori = (String) session.getAttribute("menuHoriItem");
+	if (menuHori == null) menuHori = "MenuUser.jsp";
+%>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -86,11 +90,11 @@
     <div class="fenetre-app">
         
         <aside class="menu-gauche">
-            <a href="${pageContext.request.contextPath}/ControllerPrincipal?param=user" class="elements-menu actif">Utilisateurs</a>
-            <a href="${pageContext.request.contextPath}/ControllerPrincipal?param=eleve" class="elements-menu">Eleves</a>
-            <a href="${pageContext.request.contextPath}/ControllerPrincipal?param=prof" class="elements-menu">Profs</a>
-            <a href="${pageContext.request.contextPath}/ControllerPrincipal?param=classe" class="elements-menu">Classes</a>
-            <a href="${pageContext.request.contextPath}/ControllerPrincipal?param=matiere" class="elements-menu">Materieres</a>
+            <a href="${pageContext.request.contextPath}/ControllerPrincipal?param=user" class="elements-menu  <%= menuHori.equals("MenuUser.jsp") ? "actif" : "" %>">Utilisateurs</a>
+            <a href="${pageContext.request.contextPath}/ControllerPrincipal?param=eleve" class="elements-menu  <%= menuHori.equals("MenuEleve.jsp") ? "actif" : "" %>">Eleves</a>
+            <a href="${pageContext.request.contextPath}/ControllerPrincipal?param=prof" class="elements-menu <%= menuHori.equals("MenuProfs.jsp") ? "actif" : "" %>">Profs</a>
+            <a href="${pageContext.request.contextPath}/ControllerPrincipal?param=classe" class="elements-menu <%= menuHori.equals("MenuClasses.jsp") ? "actif" : "" %>">Classes</a>
+            <a href="${pageContext.request.contextPath}/ControllerPrincipal?param=matiere" class="elements-menu <%= menuHori.equals("MenuMatieres.jsp") ? "actif" : "" %>">Materieres</a>
         </aside>
  
         <main class="zone-droite">
