@@ -86,23 +86,29 @@
     <div class="fenetre-app">
         
         <aside class="menu-gauche">
-            <a href="principale.jsp" class="elements-menu actif">Utilisateurs</a>
-            <a href="eleve.jsp" class="elements-menu">Eleves</a>
-            <a href="#" class="elements-menu">Profs</a>
-            <a href="#" class="elements-menu">Classes</a>
-            <a href="#" class="elements-menu">Materieres</a>
+            <a href="${pageContext.request.contextPath}/ControllerPrincipal?param=user" class="elements-menu actif">Utilisateurs</a>
+            <a href="${pageContext.request.contextPath}/ControllerPrincipal?param=eleve" class="elements-menu">Eleves</a>
+            <a href="${pageContext.request.contextPath}/ControllerPrincipal?param=prof" class="elements-menu">Profs</a>
+            <a href="${pageContext.request.contextPath}/ControllerPrincipal?param=classe" class="elements-menu">Classes</a>
+            <a href="${pageContext.request.contextPath}/ControllerPrincipal?param=matiere" class="elements-menu">Materieres</a>
         </aside>
  
         <main class="zone-droite">
-            <div class="barre-actions">
-                <a href="#" class="btn-action">Nouvel utilisateur</a>
-                <a href="#" class="btn-action">Voir la liste</a>
-            </div>
+            <header id="menu-horizontal">
+                <jsp:include page="${sessionScope.menuHoriItem}" />
+            </header>
             <hr class="separateur-noir">
-            <div class="contenu-module">
-                
-       </div>
-  </main>
+            <section id="contenu">
+                <%
+                    String content = (String) session.getAttribute("contentItem");
+                    if (content != null && !content.isEmpty()) {
+                %>
+                    <jsp:include page="<%= content %>" />
+                <%
+                    }
+                %>
+            </section>
+  		</main>
     </div>
 </body>
 </html>
