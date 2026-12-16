@@ -83,26 +83,33 @@
     </style>
 </head>
 <body>
-    <div class="fenetre-app">
-        
-        <aside class="menu-gauche">
-            <a href="principale.jsp" class="elements-menu actif">Utilisateurs</a>
-            <a href="eleve.jsp" class="elements-menu">Eleves</a>
-            <a href="#" class="elements-menu">Profs</a>
-            <a href="#" class="elements-menu">Classes</a>
-            <a href="#" class="elements-menu">Materieres</a>
-        </aside>
- 
-        <main class="zone-droite">
-            <div class="barre-actions">
-                <a href="#" class="btn-action">Nouvel utilisateur</a>
-                <a href="#" class="btn-action">Voir la liste</a>
-            </div>
-            <hr class="separateur-noir">
-            <div class="contenu-module">
-                
-       </div>
-  </main>
-    </div>
+	<main>
+	    <div class="fenetre-app">
+	        
+		    <aside class="menu-gauche">
+		            <a href="principale.jsp" class="elements-menu actif">Utilisateurs</a>
+		            <a href="eleve.jsp" class="elements-menu">Eleves</a>
+		            <a href="#" class="elements-menu">Profs</a>
+		            <a href="#" class="elements-menu">Classes</a>
+		            <a href="#" class="elements-menu">Materieres</a>
+		    </aside>
+		        
+		 
+		    <article class="zone-droite">
+		    	<div class="barre-actions">
+		                <a href="#" class="btn-action">Nouvel utilisateur</a>
+		                <a href="#" class="btn-action">Voir la liste</a>
+		        </div>
+		        <hr class="separateur-noir">
+		        <div class="contenu-module">
+		       </div>
+		  	</article>
+		  	
+		  	
+		  	<div>
+		  	</div>
+		  	
+	    </div>
+    </main>
 </body>
 </html>
